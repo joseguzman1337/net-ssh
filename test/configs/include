@@ -1,5 +1,0 @@
-Include subset1 "subset ws"
-IdentityFile ~/.ssh/id2.pem
-
-Host xyz
-  Include conf.d/*
